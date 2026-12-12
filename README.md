@@ -1,4 +1,8 @@
-# ACT Practice Simulator (personal use)
+# ACT Practice Simulator
+
+> **Unofficial.** This is an independent study tool. It is not affiliated with, endorsed by, or sponsored by ACT
+> Education Corp. "ACT" is a trademark of ACT Education Corp. and is used here only to describe the test this app
+> helps you practice for. Every question is original; none are official ACT questions.
 
 An offline desktop app for practicing in an interface modeled on ACT's computer-based test. The testing screens,
 tools, colors, and spacing were measured from ACT's official digital practice test. That practice test runs in the
@@ -6,10 +10,14 @@ same test driver that ACT Gateway links to. All questions are original. Scores a
 
 ## Install and launch
 
-You need Node.js 18 or newer (this computer has 26.9).
+You need [Node.js](https://nodejs.org) 18 or newer.
 
 ```bash
-cd ~/Projects/act-practice-simulator
+git clone https://github.com/squid676/act-practice-simulator.git
+```
+
+```bash
+cd act-practice-simulator
 ```
 
 ```bash
@@ -28,7 +36,7 @@ To run it in a browser instead, open the printed address (usually http://localho
 npm run dev
 ```
 
-To create a standalone macOS app in `release/` (needs about 300 MB of free disk space):
+To create a standalone macOS app in `release/` (Mac only; needs about 300 MB of free disk space):
 
 ```bash
 npm run package:mac
